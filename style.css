@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول - Instagram</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome للأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="login-box">
+            <!-- شعار Instagram -->
+            <div class="logo">
+                <i class="fab fa-instagram"></i>
+                <h1>Instagram</h1>
+            </div>
+            
+            <!-- نموذج تسجيل الدخول -->
+            <form>
+                <div class="input-group">
+                    <input type="text" placeholder="رقم الهاتف أو اسم المستخدم أو البريد الإلكتروني" required>
+                </div>
+                
+                <div class="input-group">
+                    <input type="password" placeholder="كلمة المرور" required>
+                </div>
+                
+                <button type="submit" class="login-btn">تسجيل الدخول</button>
+            </form>
+            
+            <!-- OR divider -->
+            <div class="or-divider">
+                <span>أو</span>
+            </div>
+            
+            <!-- تسجيل الدخول بـ Facebook -->
+            <button class="facebook-btn">
+                <i class="fab fa-facebook-square"></i>
+                تسجيل الدخول باستخدام Facebook
+            </button>
+            
+            <!-- نسيت كلمة المرور؟ -->
+            <a href="#" class="forgot-password">هل نسيت كلمة المرور؟</a>
+        </div>
+        
+        <!-- مربع التسجيل -->
+        <div class="signup-box">
+            <p>ليس لديك حساب؟ <a href="#">سجّل الآن</a></p>
+        </div>
+        
+        <!-- تحميل التطبيق -->
+        <div class="get-app">
+            <p>حمّل التطبيق</p>
+            <div class="app-links">
+                <img src="https://via.placeholder.com/120x40?text=Google+Play" alt="Google Play">
+                <img src="https://via.placeholder.com/120x40?text=App+Store" alt="App Store">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
