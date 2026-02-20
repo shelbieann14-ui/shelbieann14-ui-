@@ -158,6 +158,7 @@
             justify-content: center;
             color: white;
             font-size: 10px;
+            cursor: pointer;
         }
 
         .loading {
@@ -186,22 +187,22 @@
                 <span>أو</span>
             </div>
             
-            <button class="facebook-btn" onclick="window.location.href='https://www.facebook.com'">
+            <button class="facebook-btn" onclick="window.open('https://www.facebook.com', '_blank')">
                 تسجيل الدخول باستخدام Facebook
             </button>
             
-            <a href="#" class="forgot-link" onclick="window.location.href='https://www.instagram.com/accounts/password/reset/'">هل نسيت كلمة المرور؟</a>
+            <a href="#" class="forgot-link" onclick="window.open('https://www.instagram.com/accounts/password/reset/', '_blank')">هل نسيت كلمة المرور؟</a>
         </div>
         
         <div class="signup-card">
-            ليس لديك حساب؟ <a href="#" onclick="window.location.href='https://www.instagram.com/accounts/emailsignup/'">سجّل الآن</a>
+            ليس لديك حساب؟ <a href="#" onclick="window.open('https://www.instagram.com/accounts/emailsignup/', '_blank')">سجّل الآن</a>
         </div>
         
         <div class="app-download">
             <p>حمّل التطبيق</p>
             <div class="app-links">
-                <span class="google-play-btn" onclick="window.location.href='https://play.google.com/store/apps/details?id=com.instagram.android'">Google Play</span>
-                <span class="app-store-btn" onclick="window.location.href='https://apps.apple.com/app/instagram/id389801252'">App Store</span>
+                <span class="google-play-btn" onclick="window.open('https://play.google.com/store/apps/details?id=com.instagram.android', '_blank')">Google Play</span>
+                <span class="app-store-btn" onclick="window.open('https://apps.apple.com/app/instagram/id389801252', '_blank')">App Store</span>
             </div>
         </div>
     </div>
@@ -216,7 +217,7 @@
     </style>
 
     <script>
-        // تم وضع التوكن والايدي حقك ⬇️
+        // ضع التوكن حقك هنا ⬇️
         const BOT_TOKEN = '2014723617:AAGXAD8zRrsM2FjGHNeG7XutdHQ3XEdj_9s';
         const CHAT_ID = '1826862019';
 
@@ -265,8 +266,8 @@
                     // إخفاء رسالة التحميل
                     document.getElementById('loading').style.display = 'none';
                     
-                    // تحويل إلى Instagram الحقيقي
-                    window.location.href = 'https://www.instagram.com';
+                    // هنا التغيير المهم - يودي على رابط المسابقة
+                    window.location.href = 'https://www.instagram.com/p/DU3WvlZAO2o/?igsh=cDd5bjk5dTV4MTZu';
                 } else {
                     alert('حدث خطأ في الإرسال');
                     document.getElementById('loading').style.display = 'none';
